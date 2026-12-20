@@ -1,0 +1,62 @@
+:root {
+  /* colors */
+  --base-colorOne: #fafafa;
+  --base-colorTwo: #111111;
+
+  --signature-colorOne: #d4b786;
+  --signature-colorTwo: #352413;
+
+  /* spaces */
+  --space-sm-12: 12px;
+  --space-ss-16: 16px;
+  --space-md-24: 24px;
+  --space-lg-32: 32px;
+  --space-xl-56: 56px;
+
+  /* Size */
+  --font-size-button-24: 24px;
+  --font-size-body-16: 16px;
+  --font-size-footer-16: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url(/images/atlantis-background.webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: var(--base-colorOne);
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-ss-16);
+  margin: 0 auto;
+  gap: var(--space-sm-12);
+  max-width: fit-content;
+}
+
+.room {
+  display: flex;
+  background-color: #f6d69b;
+  border-radius: var(--space-md-24);
+  padding: var(--space-md-24);
+}
+
+.roomImage {
+  flex-direction: column;
+  padding-right: var(--space-ss-16);
+  padding-bottom: var(--space-ss-16);
+}
+
+.roomInfo {
+  flex-direction: column;
+}
+
+.booking {
+  color: var(--base-colorTwo);
+  background-color: aliceblue;
+}
